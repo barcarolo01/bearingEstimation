@@ -11,11 +11,13 @@ HYDROMATE_SIMULATION = True
 DE_TI = 10
 
 RHO_DEI_FLOATER = 0.98
-RESURFACE_SECONDS = (3600*3)
+RESURFACE_SECONDS = (60 * 50)
+
+min = RESURFACE_SECONDS / 60
 
 if __name__ == '__main__':
         SEED = int(sys.argv[1])
-        SIMULATION_NAME=f'ADIS_98_3h_{SEED}'
+        SIMULATION_NAME=f'ADIS_98_{min}min_{SEED}'
 
 
         TXX = np.load("TX2.npy")*10
